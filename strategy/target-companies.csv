@@ -1,0 +1,36 @@
+employer,ats,token,region,industry,careers_url,notes
+Waymo,greenhouse,waymo,south-bay,autonomous vehicles,,
+Nuro,greenhouse,nuro,south-bay,autonomous vehicles,,
+Figure,greenhouse,figureai,south-bay,humanoid robots,,
+Archer Aviation,greenhouse,archer56,south-bay,electric aircraft,,
+Reliable Robotics,ashby,reliable-robotics,south-bay,aircraft autonomy,,
+Intuitive,smartrecruiters,Intuitive,south-bay,surgical robots,,
+Western Digital,smartrecruiters,WesternDigital,south-bay,data storage,,
+Zoox,lever,zoox,peninsula-sf,autonomous vehicles,,
+Skydio,ashby,skydio,peninsula-sf,drones,,
+Verkada,greenhouse,verkada,peninsula-sf,security hardware,,
+Zipline,greenhouse,flyzipline,peninsula-sf,delivery drones,,
+Astranis,greenhouse,astranis,peninsula-sf,satellites,,
+Planet,greenhouse,planetlabs,peninsula-sf,satellites,,
+Samsara,greenhouse,samsara,peninsula-sf,connected hardware,,
+Redwood Materials,greenhouse,redwoodmaterials,peninsula-sf,battery materials and energy storage,,
+Physical Intelligence,ashby,physicalintelligence,peninsula-sf,robotics,,
+Neuralink,greenhouse,neuralink,fremont-tri-valley,medical devices,,
+Lucid Motors,greenhouse,lucidmotors,fremont-tri-valley,electric vehicles,,
+Lawrence Livermore National Laboratory,smartrecruiters,LLNL,fremont-tri-valley,national lab,,Many roles need US citizenship or a clearance
+Applied Materials,alerts,,south-bay,chip equipment,,No readable feed. Use the employer's own email job alerts.
+Lam Research,alerts,,fremont-tri-valley,chip equipment,,No readable feed. Use the employer's own email job alerts.
+KLA,alerts,,south-bay,chip equipment,,No readable feed. Use the employer's own email job alerts.
+Nvidia,alerts,,south-bay,computing hardware,,No readable feed. Use the employer's own email job alerts.
+Apple,alerts,,south-bay,consumer hardware,,No readable feed. Use the employer's own email job alerts.
+Tesla,alerts,,fremont-tri-valley,electric vehicles,,No readable feed. Use the employer's own email job alerts.
+Joby Aviation,alerts,,monterey-bay,electric aircraft,,Job system not identified yet. Probe before relying on alerts.
+Penumbra,alerts,,east-bay,medical devices,,No readable feed. Use the employer's own email job alerts.
+Genentech,alerts,,peninsula-sf,biotech facilities,,No readable feed. Use the employer's own email job alerts.
+Lawrence Berkeley National Laboratory,alerts,,east-bay,national lab,,No readable feed. Use the employer's own email job alerts.
+SLAC National Accelerator Laboratory,alerts,,peninsula-sf,national lab,,No readable feed. Use the employer's own email job alerts.
+Sandia National Laboratories,alerts,,fremont-tri-valley,national lab,,No readable feed. Many roles need US citizenship or a clearance.
+Lockheed Martin,alerts,,south-bay,space and defense,,No readable feed. Many roles need US citizenship or a clearance.
+Intel,alerts,,sacramento,chips,,Folsom site. No readable feed.
+Siemens Mobility,alerts,,sacramento,rail,,No readable feed. Use the employer's own email job alerts.
+Keysight,alerts,,north-bay,test instruments,,Santa Rosa site. No readable feed.

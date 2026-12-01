@@ -1,0 +1,23 @@
+{
+  "title_any": [
+    "mechanical", "mechatronic", "thermal", "design engineer", "product design", "manufacturing engineer",
+    "equipment engineer", "test engineer", "reliability engineer", "tooling", "hardware engineer",
+    "r&d engineer", "process engineer", "quality engineer", "structures engineer", "fluid"
+  ],
+  "title_none": [
+    "intern", "internship", "co-op", "software", "firmware", "electrical", "director",
+    "vice president", "vp", "recruiter", "sales", "technician", "site reliability",
+    "program manager", "supply manager", "developer", "fpga", "asic", "rf", "pcb", "memory", "analog"
+  ],
+  "location_any": [
+    "san francisco", "south san francisco", "bay area", "san jose", "santa clara", "sunnyvale",
+    "mountain view", "palo alto", "menlo park", "redwood city", "san carlos", "san mateo", "foster city",
+    "burlingame", "brisbane, ca", "milpitas", "cupertino", "campbell", "los gatos", "morgan hill",
+    "fremont", "newark, ca", "union city", "hayward", "san leandro", "oakland", "alameda", "emeryville",
+    "berkeley", "richmond, ca", "pleasanton", "dublin, ca", "livermore", "san ramon", "walnut creek",
+    "concord, ca", "sacramento", "folsom", "roseville", "rancho cordova", "davis, ca", "santa rosa",
+    "petaluma", "vacaville", "fairfield, ca", "stockton", "modesto", "santa cruz", "marina, ca",
+    "watsonville", "scotts valley", "northern california"
+  ],
+  "keep_unknown_location": true
+}
